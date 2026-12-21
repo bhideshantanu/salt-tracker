@@ -99,6 +99,9 @@ morning, works out the numbers, and saves them as files that the web page reads.
 ## Method notes and limits
 
 - **Measure:** specific conductance, µS/cm at 25 °C, daily mean (statistic 00003).
+- **Impossible readings:** a daily mean above 60,000 µS/cm, more than seawater (about
+  53,000), is an instrument error and is treated as missing. The highest real road-salt
+  readings in the archives are about 27,000 µS/cm.
 - **Normal level:** median of the stream's May–October daily means within the last 400
   days. A stream needs at least 60 summer days and a normal under 3,000 µS/cm.
 - **Sites:** USGS sites typed as "Stream" in the lower 48 only. Tidal streams, estuaries,

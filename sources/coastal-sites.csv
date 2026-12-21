@@ -19,7 +19,7 @@ USGS-01480025,keep,freshwater stream
 USGS-01483155,keep,freshwater stream
 USGS-01579550,keep,below Conowingo Dam; fresh upper bay
 USGS-01467005,keep,fresh tidal reach
-USGS-01484525,keep,millpond outlet; fresh
+USGS-01484525,drop,storm surge from Indian River Bay reached the gage in the Nov 26 2026 nor'easter (up to 28300 uS/cm)
 USGS-12100490,keep,inland river; gage datum is local
 # Tidal or brackish sites the two rules missed (seawater signal all season)
 USGS-02304517,drop,brackish tidal reach; above 50x all winter

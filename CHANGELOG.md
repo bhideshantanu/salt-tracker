@@ -5,6 +5,20 @@ every morning by the daily robot; those updates are not listed here. Version num
 the last number goes up for fixes, the middle number for new features, and the first
 number when a change to the methods or the data files changes the numbers people see.
 
+## Unreleased
+
+### Fixed
+- Map: hovering or tapping a dot now always shows the station whose dot is drawn on
+  top. Where dots overlapped (191 of 602 hover points on Dec 21, 2026, mostly in tight
+  clusters), it could show a hidden neighbor instead, such as the two Little Arkansas
+  River stations at Sedgwick, KS.
+- Data: daily readings above 60,000 µS/cm (more than seawater) are treated as missing.
+  This removed two readings, 87,400 and 72,200 µS/cm on Dec 10–11, 2026, at L Arkansas R
+  Upstream of ASR Facility near Sedgwick, KS (USGS 375350097262800).
+- Coastal filter: Millsboro Pond Outlet at Millsboro, DE (USGS 01484525) is now left out.
+  Storm surge from Indian River Bay reached the gage in the Nov 26, 2026 nor'easter (up to
+  28,300 µS/cm).
+
 ## 1.0.0 — 2026-11-17
 
 First citable release, archived on Zenodo with a DOI.

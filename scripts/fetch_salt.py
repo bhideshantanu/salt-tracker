@@ -66,6 +66,8 @@ BASELINE_MIN_DAYS = 60  # a stream needs this many summer days to get a normal l
 BASELINE_MAX_US = 3000.0  # higher "normal" usually means tidal or naturally saline water
 REBUILD_AFTER_DAYS = 30
 SEASON_MIN_DAYS = 30  # an archived stream needs this many winter readings
+MAX_SC = 60000  # µS/cm. Above seawater (about 53,000): an instrument error, treated as missing.
+# The highest real road-salt readings in the archives are about 27,000.
 ID_CHUNK = 300  # sites per streamflow request
 
 # Coastal filter. A sensor is left out when either rule applies:
@@ -343,6 +345,7 @@ def assemble(values: dict[str, dict[str, float]], sites: dict[str, dict],
         base = baselines.get(site_id)
         series = values.get(site_id, {})
         sc = [series.get(d) for d in dates]
+        sc = [None if v is not None and v > MAX_SC else v for v in sc]
         if base is None:
             continue  # no normal level
         if archive:

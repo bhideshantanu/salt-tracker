@@ -511,7 +511,7 @@
   let rankTab = "today", showAllRows = false;
   const rankSort = { today: ["ratio", -1], streams: ["peak", -1], states: ["rank", 1], landuse: ["pct3", -1] };
   let colors = {};
-  let circles = [], layers = [], fadedLayer = null;
+  let circles = [], layers = [], fadedLayer = null, circleIndex = new Map();
 
   const params = new URLSearchParams(location.search);
 
@@ -860,6 +860,7 @@
   function buildCircles() {
     circles.forEach((c) => c.remove());
     circles = DS.sites.map((s) => el("circle", { cx: s.x, cy: s.y, r: 0, "vector-effect": "non-scaling-stroke" }));
+    circleIndex = new Map(circles.map((c, i) => [c, i]));
   }
 
   // value and category of site i in the current view
@@ -1055,6 +1056,13 @@
   }
 
   function nearestSite(cx, cy) {
+    // A dot under the cursor wins, and when dots overlap, the one drawn on top: the browser's
+    // own hit test, so the details always match the dot people see.
+    for (const e of document.elementsFromPoint(cx, cy)) {
+      const k = circleIndex.get(e);
+      if (k !== undefined && e.parentNode) return k;
+    }
+    // Otherwise the nearest dot within 14 pixels, so small dots stay easy to hover.
     const [lx, ly] = toLogical(cx, cy);
     const r = $("map").getBoundingClientRect();
     const maxD = 14 / (r.width / MW * zoomV.k);
