@@ -6,7 +6,7 @@
  },
  "sets": {
   "live": {
-   "updated_utc": "2026-12-06T21:29:48+00:00",
+   "updated_utc": "2026-12-21T21:51:02+00:00",
    "tide_lookup_ok": true,
    "sites": [
     {
@@ -18,6 +18,16 @@
      "altitude_ft": 2.0,
      "coast_km": 10.4,
      "reason": "USGS also measures salinity here; gage at 2 ft elevation, 10 km from the coast"
+    },
+    {
+     "id": "USGS-01484525",
+     "name": "Millsboro Pond Outlet at Millsboro, DE",
+     "state": "DE",
+     "lon": -75.291,
+     "lat": 38.5946,
+     "altitude_ft": 1.4,
+     "coast_km": 7.2,
+     "reason": "on the manual list (storm surge from Indian River Bay reached the gage in the Nov 26 2026 nor'easter (up to 28300 uS/cm)); gage at 1 ft elevation, 7 km from the coast"
     },
     {
      "id": "USGS-01483700",
@@ -312,7 +322,7 @@
    ]
   },
   "2025-26": {
-   "updated_utc": "2026-11-05T21:02:58+00:00",
+   "updated_utc": "2026-12-21T21:51:52+00:00",
    "tide_lookup_ok": true,
    "sites": [
     {
@@ -324,6 +334,16 @@
      "altitude_ft": 2.0,
      "coast_km": 10.4,
      "reason": "USGS also measures salinity here; gage at 2 ft elevation, 10 km from the coast"
+    },
+    {
+     "id": "USGS-01484525",
+     "name": "Millsboro Pond Outlet at Millsboro, DE",
+     "state": "DE",
+     "lon": -75.291,
+     "lat": 38.5946,
+     "altitude_ft": 1.4,
+     "coast_km": 7.2,
+     "reason": "on the manual list (storm surge from Indian River Bay reached the gage in the Nov 26 2026 nor'easter (up to 28300 uS/cm)); gage at 1 ft elevation, 7 km from the coast"
     },
     {
      "id": "USGS-01483700",
